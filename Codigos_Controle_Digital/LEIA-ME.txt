@@ -1,0 +1,7 @@
+firmware_malha_aberta/  ensaios de identificacao (PlatformIO)
+firmware_PI/            controlador PI (PlatformIO)
+python/registrar.py     telemetria em malha aberta:  py registrar.py COM4
+python/registrar_mf.py  telemetria em malha fechada: py registrar_mf.py COM4
+python/analise.py       identificacao, projeto e graficos: py analise.py
+  dependencias: py -m pip install numpy scipy matplotlib pyserial control==0.10.2
+dados/                  CSVs da bancada (y e r em pulsos/s; 2 pulsos = 1 volta)
